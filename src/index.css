@@ -1,0 +1,23 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #e6f2ff;
+  --color-text: #001832;
+  --color-primary: #2e90fa;
+  --color-card: #ffffff;
+}
+
+.dark {
+  --color-bg: #000c1a;
+  --color-text: #e6f2ff;
+  --color-primary: #2e90fa;
+  --color-card: #001631;
+}
+
+@layer utilities {
+  .bg-bg { background-color: var(--color-bg); }
+  .text-text { color: var(--color-text); }
+  .bg-primary { background-color: var(--color-primary); }
+  .bg-card { background-color: var(--color-card); }
+}
